@@ -13,7 +13,7 @@ Two parts:
       out-of-fold probability (< 0.05) while another class gets > 0.80 are flagged as
       "possible label issues" (simplified confident-learning check).
 
-2. A blind review sheet for a human rater (Tahir Hoca or another expert)
+2. A blind review sheet for a human rater (An expert)
    15 hold-out hosts, chosen with a fixed seed from four groups:
      A  6 x true 8, predicted 4 with high confidence   (the main error of the model)
      B  4 x true 4, predicted 8 with high confidence
