@@ -54,7 +54,7 @@ rating them level 4, so a result below 8 does not mean that a site is safe.
 ## Data
 
 - `matches_with_digits.csv`, the labelled dataset (75,959 domains), was obtained from the Turkish Cybersecurity
-  Directorate (Siber Güvenlik Başkanlığı) and is **not included**. The app runs without it. The training and
+  Directorate (Siber Güvenlik Başkanlığı). The app runs without it. The training and
   experiment scripts need it in this folder.
 - `top-1m.csv` is the list of the one million most popular domains, from [Tranco](https://tranco-list.eu).
 - Output files that list dataset domains with their labels are also left out of `results/`.
