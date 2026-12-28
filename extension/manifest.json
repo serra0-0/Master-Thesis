@@ -1,0 +1,28 @@
+{
+    "manifest_version": 3,
+    "name": "Real-Time Typosquatting Blocker",
+    "version": "1.1",
+    "description": "Checks each page with the local logistic regression engine (app.py): green SAFE for level 1, yellow SUSPICIOUS for level 4, red DANGER for level 8.",
+    "permissions": [
+        "tabs",
+        "activeTab"
+    ],
+    "host_permissions": [
+        "http://127.0.0.1:5000/*"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "http://*/*",
+                "https://*/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_start"
+        }
+    ]
+}
